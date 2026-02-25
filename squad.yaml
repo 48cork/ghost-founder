@@ -1,0 +1,12 @@
+﻿name: ghost-founder
+version: 1.0.0
+description: "A 3-agent squad that handles Lead Gen, CRM, and Invoicing for solo agency owners"
+author: 48cork
+aios:
+  minVersion: "1.0.0"
+  type: squad
+components:
+  agents:
+    - lead-gen-agent
+    - crm-agent
+    - invoicing-agent
